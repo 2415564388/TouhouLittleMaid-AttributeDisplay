@@ -1,0 +1,18 @@
+{
+  "screen.tlm_atrribute_display.maid_attribute": "女仆属性",
+  "gui.tlm_atrribute_display.button.attribute": "属性",
+  "gui.tlm_atrribute_display.button.attribute.desc": "查看女仆详细属性",
+  "gui.tlm_atrribute_display.attribute.detail": "按 Shift 显示细节",
+  "gui.tlm_atrribute_display.attribute.base": "基础数值: %s",
+  "gui.tlm_atrribute_display.attribute.intrinsic": "界面补正值: %s",
+  "gui.tlm_atrribute_display.attribute.add": "加法乘区: %s",
+  "gui.tlm_atrribute_display.attribute.mult_base": "乘法乘区: %s",
+  "gui.tlm_atrribute_display.attribute.mult_total": "独立乘法乘区: %s",
+  "gui.tlm_atrribute_display.attribute.format": "(%s%s)x(1%s)x%s=%s",
+  "gui.tlm_atrribute_display.attribute.page": "第 %s/%s 页",
+  "gui.tlm_atrribute_display.attribute.no_data": "当前没有可显示的属性",
+  "gui.tlm_atrribute_display.attribute.favorite.add": "收藏该属性",
+  "gui.tlm_atrribute_display.attribute.favorite.remove": "取消收藏",
+  "gui.tlm_atrribute_display.group.favorites": "收藏夹",
+  "gui.tlm_atrribute_display.group.favorites.empty": "收藏夹中还没有属性"
+}

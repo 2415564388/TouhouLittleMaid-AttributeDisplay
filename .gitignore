@@ -1,0 +1,32 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+!gradle/wrapper/gradle-wrapper.jar
+
+# minecraft
+run
+run-data
+logs
+crash-reports
+
+# os
+.DS_Store
+Thumbs.db
+
+# extracted api sources (dev artifacts)
+net/

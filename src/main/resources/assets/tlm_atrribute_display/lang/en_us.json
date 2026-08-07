@@ -1,0 +1,18 @@
+{
+  "screen.tlm_atrribute_display.maid_attribute": "Maid Attributes",
+  "gui.tlm_atrribute_display.button.attribute": "Attributes",
+  "gui.tlm_atrribute_display.button.attribute.desc": "View the maid's detailed attributes",
+  "gui.tlm_atrribute_display.attribute.detail": "Press Shift to show details",
+  "gui.tlm_atrribute_display.attribute.base": "Base value: %s",
+  "gui.tlm_atrribute_display.attribute.intrinsic": "Display offset: %s",
+  "gui.tlm_atrribute_display.attribute.add": "Addition: %s",
+  "gui.tlm_atrribute_display.attribute.mult_base": "Multiply Base: %s",
+  "gui.tlm_atrribute_display.attribute.mult_total": "Multiply total: %s",
+  "gui.tlm_atrribute_display.attribute.format": "(%s%s)x(1%s)x%s=%s",
+  "gui.tlm_atrribute_display.attribute.page": "Page %s/%s",
+  "gui.tlm_atrribute_display.attribute.no_data": "No displayable attributes",
+  "gui.tlm_atrribute_display.attribute.favorite.add": "Add to favorites",
+  "gui.tlm_atrribute_display.attribute.favorite.remove": "Remove from favorites",
+  "gui.tlm_atrribute_display.group.favorites": "Favorites",
+  "gui.tlm_atrribute_display.group.favorites.empty": "No favorited attributes yet"
+}
